@@ -1,3 +1,18 @@
+/* buat variable */
+:root {
+    --primary-color: #10288C;
+    --primary-dark:#1C2859;
+    --secondary-color: #7C93F2 ;
+    --accent-color: #B5C4FF;
+    --bg-ligt: #E3E9FF;
+    --white: #f7f7fb;
+    --text-muted: #f7f7fb;
+    --border-color:#000015 ;
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.8) ;
+    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
+    --transition-fast: all 0.3s ease ;
+}
+
 *{
     margin: 0;
     padding: 0;
@@ -7,8 +22,8 @@
 body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
-    color: #090031;
-    background-color: rgb(255, 255, 255);
+    color: var(--primary-dark);
+    background-color: var(--primary-dark);
 }
 /*class container*/ 
 .container {
@@ -50,7 +65,7 @@ nav{
     padding: 6px 14px;
     margin: 0 2px;
     border-radius: 4px;
-    transition: all 0.3 ease;
+    transition: var(--transition-fast);
  }
 
  nav a:hover, 
@@ -58,4 +73,77 @@ nav{
     background-color: rgba(255,255,2555,0.25);
     font-weight: bold;
     
+ }
+
+ main {
+    padding: 40px 0;
+
+ }
+
+ .section {
+    margin-bottom: 50px;
+ }
+ .section-title {
+    text-align: center;
+    font-size: 1.8;
+    color: var(--white);
+    margin-bottom: 5px;
+ }
+
+ .section-subtitle {
+    text-align: center;
+    color: var(--accent-color);
+    font-size: 0,95rem;
+    margin-bottom: 30px;
+ }
+ /* card grid */
+ .card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px ;
+    justify-content: center;
+ }
+
+ /* card component */
+ .card {
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+    flex:  1 1 300px;
+    max-width: 340px;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition-fast);
+    border: 1px solid var(--border-color);
+
+ }
+ .card:hover {
+    transform: translateY(-12px);
+    box-shadow: var(--shadow-hover);
+ }
+ .card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+ }
+
+ .card-body {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+ }
+
+ .card-title {
+    font-size: 1.2rem;
+    color: var(--primary-dark);
+    margin-bottom: 10px;
+
+ }
+
+ .card-text {
+    font-size: 0.9rem ;
+    color: var(--primary-color);
+    margin-bottom: 15px;
  }
