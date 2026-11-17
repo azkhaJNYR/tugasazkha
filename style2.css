@@ -247,7 +247,7 @@ nav{
 }
 
 footer {
-      background-color: var(--secondary-color);
+      background-color: var(--border-color);
       color: var(--white);
       text-align: center ;
       padding: 20px 0;
