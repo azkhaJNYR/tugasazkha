@@ -1,152 +1,168 @@
 /* buat variable */
 :root {
-    --primary-color: #10288C;
-    --primary-dark:#1C2859;
-    --secondary-color: #7C93F2 ;
-    --accent-color: #B5C4FF;
-    --bg-ligt: #E3E9FF;
-    --white: #f7f7fb;
-    --text-muted: #f7f7fb;
-    --border-color:#000015 ;
-    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.8) ;
-    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
-    --transition-fast: all 0.5s ease ;
+   --primary-color: #10288C;
+   --primary-dark: #1C2859;
+   --secondary-color: #7C93F2;
+   --accent-color: #B5C4FF;
+   --bg-ligt: #E3E9FF;
+   --white: #f7f7fb;
+   --text-muted: #f7f7fb;
+   --border-color: #000015;
+   --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.8);
+   --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
+   --transition-fast: all 0.5s ease;
 }
 
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
 }
 
-body{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
-    color: var(--accent-color);
-    background-color: var(--primary-dark);
+body {
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   line-height: 1.6;
+   color: var(--accent-color);
+   background-color: var(--primary-dark);
 }
-/*class container*/ 
+
+/*class container*/
 .container {
-    width: 90%;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0 15px;
+   width: 90%;
+   max-width: 1100px;
+   margin: 0 auto;
+   padding: 0 15px;
 }
+
 /* header dan navigasi*/
 
 header {
-    background-color: #01121f;
-    color: rgb(245, 249, 253);
-    padding: 25px 0;
-    text-align: center;
-    box-shadow: 0 2px 8px rgba(0,0,0,3);
+   background-color: #01121f;
+   color: rgb(245, 249, 253);
+   padding: 25px 0;
+   text-align: center;
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 3);
 }
 
 header h1 {
-    font-size: 2rem;
-    margin-bottom: 5px;
+   font-size: 2rem;
+   margin-bottom: 5px;
 
 }
 
 header p {
-    font-size: 0.95rem;
-    opacity: 0.9;
-    margin-bottom: 15px;
+   font-size: 0.95rem;
+   opacity: 0.9;
+   margin-bottom: 15px;
 }
 
-nav{
-    margin-top: 10px;
-    font-size: 0.95rem;
+nav {
+   margin-top: 10px;
+   font-size: 0.95rem;
 
 }
- nav a{
-    color: rgb(255, 239, 239);
-    text-decoration: none;
-    padding: 6px 14px;
-    margin: 0 2px;
-    border-radius: 4px;
-    transition: var(--transition-fast);
- }
 
- nav a:hover, 
- nav a.active {
-    background-color: rgba(255,255,2555,0.25);
-    font-weight: bold;
-    
- }
+nav a {
+   color: rgb(255, 239, 239);
+   text-decoration: none;
+   padding: 6px 14px;
+   margin: 0 2px;
+   border-radius: 4px;
+   transition: var(--transition-fast);
+}
 
- main {
-    padding: 40px 0;
+nav a:hover,
+nav a.active {
+   background-color: rgba(255, 255, 2555, 0.25);
+   font-weight: bold;
 
- }
+}
 
- .section {
-    margin-bottom: 50px;
- }
- .section-title {
-    text-align: center;
-    font-size: 1.8;
-    color: var(--white);
-    margin-bottom: 5px;
- }
+main {
+   padding: 40px 0;
 
- .section-subtitle {
-    text-align: center;
-    color: var(--accent-color);
-    font-size: 0.95rem;
-    margin-bottom: 30px;
- }
- /* card grid */
- .card-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 25px ;
-    justify-content: center;
- }
+}
 
- /* card component */
- .card {
-    background-color: var(--white);
-    border-radius: 10px;
-    box-shadow: var(--shadow-soft);
-    overflow: hidden;
-    flex:  1 1 300px;
-    max-width: 340px;
-    display: flex;
-    flex-direction: column;
-    transition: var(--transition-fast);
-    border: 1px solid var(--border-color);
+.section {
+   margin-bottom: 50px;
+}
 
- }
- .card:hover {
-    transform: translateY(-15px);
-    box-shadow: var(--shadow-hover);
- }
- .card-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
- }
+.section-title {
+   text-align: center;
+   font-size: 1.8;
+   color: var(--white);
+   margin-bottom: 5px;
+}
 
- .card-body {
-    padding: 22px;
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
- }
+.section-subtitle {
+   text-align: center;
+   color: var(--accent-color);
+   font-size: 0.95rem;
+   margin-bottom: 30px;
+}
 
- .card-title {
-    font-size: 1.2rem;
-    color: var(--primary-dark);
-    margin-bottom: 10px;
+/* card grid */
+.card-grid {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 25px;
+   justify-content: center;
+}
 
- }
+.pricing-container {
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   gap: 20px;
+   max-width: 900px;
+   margin: 0 auto;
+   padding: 20px;
+}
 
- .card-text {
-    font-size: 0.9rem ;
-    color: var(--primary-color);
-    margin-bottom: 15px;
- }
+/* card component */
+.card {
+   background-color: var(--white);
+   border-radius: 10px;
+   box-shadow: var(--shadow-soft);
+   overflow: hidden;
+   flex: 1 1 300px;
+   max-width: 340px;
+   display: flex;
+   flex-direction: column;
+   transition: var(--transition-fast);
+   border: 1px solid var(--border-color);
+
+}
+
+.card:hover {
+   transform: translateY(-15px);
+   box-shadow: var(--shadow-hover);
+}
+
+.card-img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+
+.card-body {
+   padding: 22px;
+   display: flex;
+   flex-direction: column;
+   flex-grow: 1;
+}
+
+.card-title {
+   font-size: 1.2rem;
+   color: var(--primary-dark);
+   margin-bottom: 10px;
+
+}
+
+.card-text {
+   font-size: 0.9rem;
+   color: var(--primary-color);
+   margin-bottom: 15px;
+}
 
 .video-container {
    position: relative;
@@ -173,13 +189,13 @@ nav{
 
 }
 
-.pricing-card.featured{
+.pricing-card.featured {
    border: 5px solid var(--secondary-color);
    transform: scale(1.03);
 
 }
 
-.pricing-card.featured:hover{
+.pricing-card.featured:hover {
    transform: scale(1.03) translateY(-8px);
 }
 
@@ -196,64 +212,67 @@ nav{
 }
 
 .badge.featured {
-      background-color: var(--accent-color);
-      color: var(--white);
+   background-color: var(--accent-color);
+   color: var(--white);
 }
 
 .card-price {
-      font-size: 1.6rem;
-      font-weight: bold;
-      color: var(--primary-color);
-      margin: 8px 0 15px 0;
+   font-size: 1.6rem;
+   font-weight: bold;
+   color: var(--primary-color);
+   margin: 8px 0 15px 0;
 }
+
 .card-features {
-      list-style: none;
-      margin-bottom: 20px;
-      text-align: left;
-      padding: 0 15px;
+   list-style: none;
+   margin-bottom: 20px;
+   text-align: left;
+   padding: 0 15px;
 }
 
 .card-featured li {
-      font-size: 0.9rem;
-      padding: 7px 0;
-      border-bottom: 1px dashed var(--primary-dark);
-      color: #444 ;
+   font-size: 0.9rem;
+   padding: 7px 0;
+   border-bottom: 1px dashed var(--primary-dark);
+   color: #444;
 }
 
 .card-features li::before {
-      content: "✓";
-      font-weight: bold;
-      color: var(--primary-color);
+   content: "✓";
+   font-weight: bold;
+   color: var(--primary-color);
 
 
 }
 
 .btn-primary {
-      display: inline-block;
-      background-color: var(--primary-color);
-      color: var(--white);
-      padding: 10px 20px;
-      text-decoration: none;
-      border-radius: 6px;
-      font-weight: bold;
-      font-style: 0.9rem;
-      text-align: center;
-      margin-top: auto;
-      transition: var(--transition-fast);
+   display: inline-block;
+   background-color: var(--primary-color);
+   color: var(--white);
+   padding: 10px 20px;
+   text-decoration: none;
+   border-radius: 6px;
+   font-weight: bold;
+   font-style: 0.9rem;
+   text-align: center;
+   margin-top: auto;
+   transition: var(--transition-fast);
 
 }
-.btn-primary:hover{
-      background-color: var(--primary-dark);
+
+.btn-primary:hover {
+   background-color: var(--primary-dark);
 }
 
 footer {
-      background-color: var(--border-color);
-      color: var(--white);
-      text-align: center ;
-      padding: 20px 0;
-      margin-top: 40px;
-      font-size: 0.85rem;
+   background-color: var(--border-color);
+   color: var(--white);
+   text-align: center;
+   padding: 20px 0;
+   margin-top: 40px;
+   font-size: 0.85rem;
 }
+
 /* wadah dua kolom (layout form & info studio */
 .contact-wrapper {
    display: flex;
@@ -278,7 +297,7 @@ footer {
    border-radius: 8px;
    padding: 20px;
    margin-bottom: 25px;
-   background-color: #fafafa;
+   background-color: #ffffff;
 }
 
 .form-fieldset legend {
@@ -302,35 +321,35 @@ footer {
 }
 
 .required {
-   color: #e53935;
+   color: #ff0000;
    font-weight: bold;
 }
 
 /* penataan input teks, select, date dan text area */
-.form-group input[type="text"]
-.form-group input[type="email"]
-.form-group input[type="tel"]
-.form-group input[type="date"]
+.form-group input[type="text"], 
+.form-group input[type="email"], 
+.form-group input[type="tel"],
+.form-group input[type="date"],
 .form-group select,
 .form-group textarea {
    width: 100%;
    padding: 10px 14px;
    font-family: inherit;
    font-size: 0.95rem;
-   border: 1px solid var(--border-color);
+   border:1px solid var(--primary-color);
    border-radius: 6px;
    background-color: var(--white);
-   color: var(--secondary-color);
+   color: var(--primary-color);
    transition: var(--transition-fast);
 }
 
 /* efek highlight saat input diklik/fokus */
-.form-group input:focus
-.form-group select:focus
+.form-group input:focus, 
+.form-group select:focus, 
 .form-group textarea:focus {
    outline: none;
-   border-color: var(--primary-color);
-   box-shadow: 0 0 0 3px rgba(0, 128, 128, 0.15);
+   border-color: var(--primary-dark);
+   box-shadow: 0 0 0 2px rgba(59, 15, 255, 0.5);
 }
 
 /* penataan radio button & checkbox */
@@ -369,8 +388,8 @@ footer {
 }
 
 .btn-secondary {
-   background-color: #e0e0e0;
-   color: #333333;
+   background-color: var(--primary-color);
+   color: #ffffff;
    border: none;
    padding: 10px 20px;
    border-radius: 6px;
@@ -381,7 +400,7 @@ footer {
 }
 
 .btn-secondary:hover {
-   background-color: #d0d0d0;
+   background-color: var(--primary-color);
 }
 
 /* kolom kanan: kartu informasi studio & peta */
@@ -433,5 +452,4 @@ footer {
    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
    line-height: 0;
 }
-
 
