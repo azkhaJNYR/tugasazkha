@@ -230,7 +230,7 @@ main {
    padding: 0 15px;
 }
 
-.card-featured li {
+.card-features li {
    font-size: 0.9rem;
    padding: 7px 0;
    border-bottom: 1px dashed var(--primary-dark);
@@ -283,7 +283,8 @@ footer {
 
 /* kolom kiri : kartu formulir pemesanan */
 .contact-form-card {
-   flex: 2 1 500px;
+   flex: 2 1 450px;
+   min-width: 0;
    background-color: var(--white);
    padding: 30px;
    border-radius: 10px;
@@ -371,7 +372,7 @@ footer {
    margin-bottom: 8px;
    cursor: pointer;
    font-size: 0.95rem;
-   columns: var(--secondary-color);
+   color: var(--secondary-color);
 }
 
 .inline-label input,
@@ -405,7 +406,8 @@ footer {
 
 /* kolom kanan: kartu informasi studio & peta */
 .contact-info-card {
-   flex: 1 1 320px;
+   flex: 1 1 250px;
+   min-width: 0;
    background-color: var(--primary-color);
    color: var(--white);
    padding: 30px;
