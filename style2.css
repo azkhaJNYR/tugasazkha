@@ -261,7 +261,8 @@ main {
 }
 
 .btn-primary:hover {
-   background-color: var(--primary-dark);
+   background-color: var(--secondary-color);
+   color: var(--border-color);
 }
 
 footer {
@@ -389,8 +390,8 @@ footer {
 }
 
 .btn-secondary {
-   background-color: var(--primary-color);
-   color: #ffffff;
+   background-color: var(--secondary-color);
+   color: var(--border-color);
    border: none;
    padding: 10px 20px;
    border-radius: 6px;
@@ -402,6 +403,7 @@ footer {
 
 .btn-secondary:hover {
    background-color: var(--primary-color);
+   color: var(--bg-ligt);
 }
 
 /* kolom kanan: kartu informasi studio & peta */
@@ -455,3 +457,54 @@ footer {
    line-height: 0;
 }
 
+/* Dari Materi Terbaru Untuk JS */
+
+/* Penataan Input Dinamis pada Halaman Kontak */
+.dynamic-input-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.input-dynamic {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+/* Tombol Tambah Link */
+.btn-tambah {
+    background-color: var(--accent-color);
+    color: var(--primary-dark);
+    border: 1px dashed var(--primary-color);
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: var(--transition-fast);
+}
+
+.btn-tambah:hover {
+    background-color: var(--primary-dark);
+    color: var(--bg-ligt);
+}
+
+/* Tombol Hapus Baris */
+.btn-hapus {
+    background-color: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef9a9a;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.btn-hapus:hover {
+    background-color: #ffcdd2;
+}
