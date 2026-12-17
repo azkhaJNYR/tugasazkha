@@ -11,6 +11,13 @@
    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.8);
    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
    --transition-fast: all 0.5s ease;
+   --bg-page: #0a1424;
+   --bg-card: #162447;
+   --bg-nav: #07101f;
+   --accent: #4f6fa5;
+   --text-main: #e2e8f0;
+   --text-heading: #93b5e1;
+   --shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
 }
 
 * {
@@ -37,11 +44,12 @@ body {
 /* header dan navigasi*/
 
 header {
-   background-color: #01121f;
+   background-color: var(--bg-nav);
    color: rgb(245, 249, 253);
    padding: 25px 0;
    text-align: center;
    box-shadow: 0 2px 8px rgba(0, 0, 0, 3);
+   position: relative;
 }
 
 header h1 {
@@ -328,8 +336,8 @@ footer {
 }
 
 /* penataan input teks, select, date dan text area */
-.form-group input[type="text"], 
-.form-group input[type="email"], 
+.form-group input[type="text"],
+.form-group input[type="email"],
 .form-group input[type="tel"],
 .form-group input[type="date"],
 .form-group select,
@@ -338,7 +346,7 @@ footer {
    padding: 10px 14px;
    font-family: inherit;
    font-size: 0.95rem;
-   border:1px solid var(--primary-color);
+   border: 1px solid var(--primary-color);
    border-radius: 6px;
    background-color: var(--white);
    color: var(--primary-color);
@@ -346,8 +354,8 @@ footer {
 }
 
 /* efek highlight saat input diklik/fokus */
-.form-group input:focus, 
-.form-group select:focus, 
+.form-group input:focus,
+.form-group select:focus,
 .form-group textarea:focus {
    outline: none;
    border-color: var(--primary-dark);
@@ -461,50 +469,388 @@ footer {
 
 /* Penataan Input Dinamis pada Halaman Kontak */
 .dynamic-input-row {
-    display: flex;
-    gap: 10px;
-    margin-bottom: 10px;
-    align-items: center;
+   display: flex;
+   gap: 10px;
+   margin-bottom: 10px;
+   align-items: center;
 }
 
 .input-dynamic {
-    flex: 1;
-    padding: 10px 14px;
-    border: 1px solid var(--border-color);
-    border-radius: 6px;
-    font-size: 0.95rem;
+   flex: 1;
+   padding: 10px 14px;
+   border: 1px solid var(--border-color);
+   border-radius: 6px;
+   font-size: 0.95rem;
 }
 
 /* Tombol Tambah Link */
 .btn-tambah {
-    background-color: var(--accent-color);
-    color: var(--primary-dark);
-    border: 1px dashed var(--primary-color);
-    padding: 8px 16px;
-    border-radius: 6px;
-    cursor: pointer;
-    font-size: 0.88rem;
-    font-weight: 600;
-    transition: var(--transition-fast);
+   background-color: var(--accent-color);
+   color: var(--primary-dark);
+   border: 1px dashed var(--primary-color);
+   padding: 8px 16px;
+   border-radius: 6px;
+   cursor: pointer;
+   font-size: 0.88rem;
+   font-weight: 600;
+   transition: var(--transition-fast);
 }
 
 .btn-tambah:hover {
-    background-color: var(--primary-dark);
-    color: var(--bg-ligt);
+   background-color: var(--primary-dark);
+   color: var(--bg-ligt);
 }
 
 /* Tombol Hapus Baris */
 .btn-hapus {
-    background-color: #ffebee;
-    color: #c62828;
-    border: 1px solid #ef9a9a;
-    padding: 8px 14px;
-    border-radius: 6px;
-    cursor: pointer;
-    font-size: 0.85rem;
-    font-weight: 600;
+   background-color: #ffebee;
+   color: #c62828;
+   border: 1px solid #ef9a9a;
+   padding: 8px 14px;
+   border-radius: 6px;
+   cursor: pointer;
+   font-size: 0.85rem;
+   font-weight: 600;
 }
 
 .btn-hapus:hover {
-    background-color: #ffcdd2;
+   background-color: #ffcdd2;
+}
+
+/* === WADAH UTAMA CV === */
+/* === WADAH UTAMA TRANSPARAN (SUPAYA KARTU TERPISAH) === */
+.cv-container {
+  max-width: 850px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+/* === BUBBLE NAMA (KIRI) & FOTO (TERPISAH DI KANAN) === */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.hero-section h1 {
+  flex: 1;
+  background: linear-gradient(135deg, #101d3b, #1f3461);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 36px 28px;
+  font-size: 1.9rem;
+  color: var(--text-heading);
+  letter-spacing: 1.5px;
+}
+
+.profile-img {
+  width: 155px;
+  height: 195px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 2px solid var(--text-heading);
+  box-shadow: var(--shadow);
+  flex-shrink: 0;
+}
+
+/* === SETIAP SECTION JADI BUBBLE / KARTU TERPISAH === */
+.cv-section {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 24px 28px;
+  margin-bottom: 20px;
+}
+
+.cv-section h2 {
+  font-size: 1.1rem;
+  color: var(--text-heading);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  border-left: 4px solid var(--accent);
+  padding-left: 10px;
+  margin-bottom: 14px;
+}
+
+.cv-section p {
+  color: var(--text-main);
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.cv-section p.job-title {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.cv-list {
+  padding-left: 20px;
+}
+
+.cv-list li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+/* === TABEL DATA DIRI DI DALAM BUBBLE === */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-card);
+  border-radius: 16px;
+  overflow: hidden;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  
+}
+
+.data-table td {
+  padding: 9px ;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.95rem;
+  vertical-align: top;
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table td:first-child {
+  font-weight: 600;
+  color: var(--text-heading);
+  width: 35%;
+  padding-right: 12px;
+}
+
+.data-table td:last-child {
+  word-break: break-word;
+}
+
+/* === RESPONSIF LAYAR HP === */
+@media (max-width: 600px) {
+  .hero-section {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-section h1 {
+    width: 100%;
+    padding: 24px 16px;
+    font-size: 1.5rem;
+  }
+
+  .data-table td:first-child {
+    width: 42%;
+  }
+}
+
+/* === TRANSISI HALUS UNTUK SEMUA BUBBLE === */
+.cv-section,
+.hero-section h1,
+.profile-img {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+/* === EFEK HOVER PADA BUBBLE SECTION & NAMA === */
+.cv-section:hover,
+.hero-section h1:hover {
+  transform: translateY(-4px); /* Sedikit terangkat ke atas */
+  border-color: var(--text-heading); /* Garis tepi menyala biru terang */
+  box-shadow: 0 14px 32px rgba(79, 111, 165, 0.35); /* Bayangan glow lembut */
+}
+
+/* === EFEK HOVER PADA FOTO === */
+.profile-img:hover {
+  transform: scale(1.03); /* Sedikit membesar */
+  border-color: #ffffff;
+  box-shadow: 0 14px 32px rgba(79, 111, 165, 0.45);
+}
+
+/* === WARNA TEKS DEFAULT (SAAT TIDAK DI-HOVER: BIRU) === */
+.cv-section p,
+.cv-section li,
+.data-table td,
+.cv-section p.job-title {
+  color: var(--text-heading); /* Biru lembut (#93b5e1) */
+  transition: color 0.25s ease;
+}
+
+/* === WARNA TEKS SAAT BUBBLE DI-HOVER: PUTIH === */
+.cv-section:hover p,
+.cv-section:hover li,
+.cv-section:hover .data-table td,
+.cv-section:hover p.job-title,
+.cv-section:hover h2 {
+  color: #ffffff;
+}
+
+/* === VARIABEL MODE TERANG === */
+body.light-mode {
+  --bg-page: #f0f4f8;
+  --bg-card: #ffffff;
+  --bg-nav: #1e293b;
+  --accent: #3b82f6;
+  --text-main: #1e293b;
+  --text-heading: #1e3a8a;
+  --border-color: rgba(30, 58, 138, 0.2);
+  --shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+/* Penyesuaian warna teks saat hover di Mode Terang */
+body.light-mode .cv-section:hover p,
+body.light-mode .cv-section:hover li,
+body.light-mode .cv-section:hover .data-table td,
+body.light-mode .cv-section:hover p.job-title,
+body.light-mode .cv-section:hover h2 {
+  color: #0f172a;
+}
+
+/* Penyesuaian banner nama di Mode Terang */
+body.light-mode .hero-section h1 {
+  background: linear-gradient(135deg, #e2e8f0, #f8fafc);
+  color: var(--text-heading);
+}
+
+/* === STYLE TOMBOL TOGGLE === */
+.theme-btn {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  margin-top: 0;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.theme-btn:hover {
+  background-color: var(--accent);
+}
+
+/* Pastikan background halaman ikut terang saat light-mode */
+body.light-mode {
+  background-color: var(--bg-ligt);
+}
+
+/* Pastikan tabel DATA DIRI tetap dapat bubble putih */
+body.light-mode .data-table {
+  background-color: #ffffff;
+  color: #1e293b;
+}
+
+body.light-mode .data-table td,
+body.light-mode .data-table th {
+  color: #1e293b;
+}
+
+body.light-mode .data-table td:first-child {
+  color: #1e3a8a;
+}
+
+/* Ubah warna background header saat Mode Terang */
+body.light-mode {
+  --bg-nav:var(--primary-color)
+   /* Bisa diganti #e2e8f0 kalau mau agak abu-abu lembut */
+}
+
+/* Sesuaikan warna teks, link, dan tombol di dalam header saat Mode Terang */
+body.light-mode header {
+  color: #ffffff;
+  border-bottom: 1px solid rgba(30, 58, 138, 0.15);
+}
+
+body.light-mode header p {
+  color: #c6d9f5;
+}
+
+body.light-mode header nav a {
+  color: #cad9f1;
+}
+
+body.light-mode header nav a:hover,
+body.light-mode header nav a.active {
+  background-color: #2e57c7;
+  color: #ffffff;
+}
+
+body.light-mode .theme-btn {
+  color: #d6e6ff;
+  background-color: rgba(2, 10, 33, 0.25);
+  border-color: rgba(30, 58, 138, 2);
+}
+
+body.light-mode .theme-btn:hover {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+/* === PERBAIKAN WARNA TEKS MODE TERANG DI INDEX.HTML === */
+body.light-mode h2,
+body.light-mode .section-title,
+body.light-mode .portfolio-title {
+  color: #1e3a8a; /* Biru navy gelap biar jelas */
+}
+
+body.light-mode p,
+body.light-mode .section-subtitle {
+  color: #475569; /* Abu-abu tua buat deskripsi */
+}
+
+/* Pastikan teks di dalam kartu putih tetap jelas */
+body.light-mode .card h2,
+body.light-mode .card h3,
+body.light-mode .card p {
+  color: #1e293b;
+}
+
+/* Kecuali teks di dalam header (tetap putih karena header masih biru gelap) */
+body.light-mode header h1,
+body.light-mode header p,
+body.light-mode header nav a {
+  color: #ffffff;
+}
+
+/* === PERBAIKAN MODE TERANG DI CONTACT.HTML === */
+
+/* 1. Bikin teks di dalam kotak biru gelap (Kantor & Studio) tetap putih */
+body.light-mode .kantor-section,
+body.light-mode .kantor-section h2,
+body.light-mode .kantor-section p,
+body.light-mode .kantor-section b,
+body.light-mode .info-card p,
+body.light-mode .info-box p {
+  color: #e2e8f0;
+}
+
+/* 2. Bikin tombol "Bersihkan Formulir" jelas terbaca */
+body.light-mode button[type="reset"],
+body.light-mode .btn-reset {
+  background-color: #e2e8f0;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+}
+
+body.light-mode button[type="reset"]:hover,
+body.light-mode .btn-reset:hover {
+  background-color: #cbd5e1;
+}
+
+body.light-mode .studio-box,
+body.light-mode .studio-box p,
+body.light-mode .studio-box b,
+body.light-mode .studio-box i,
+body.light-mode .studio-box h2,
+body.light-mode .studio-box span,
+body.light-mode .studio-box a {
+  color: #e2e8f0;
 }
